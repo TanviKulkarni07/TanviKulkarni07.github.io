@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://tanvi.github.io/sitemap.xml
+Sitemap: https://tanvikulkarni07.github.io/sitemap.xml
