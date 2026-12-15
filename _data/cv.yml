@@ -26,6 +26,7 @@ cv:
   sections:
     Experience:
       - position: Freelance
+        location: Tokyo, Japan
         start_date: Jan 2026
         end_date: Present
         highlights:
@@ -113,6 +114,10 @@ cv:
         keywords: [GitHub, GitHub Actions (CI/CD), VSCode]
       - name: AI coding assistants
         keywords: [GitHub Copilot, Claude Code, Codex]
+
+    Certifications:
+      - bullet: "**NLP with Classification and Vector Spaces**, Coursera"
+      - bullet: "**NLP with Probabilistic Models**, Coursera"
 
     Languages:
       - name: English
