@@ -2,6 +2,15 @@ cv:
   name: Tanvi Vinay Kulkarni
   label: CV & AI Research Engineer
   email: tanvi98.k@gmail.com
+  summary: >-
+    I am an Indian-born AI researcher and engineer with an M.S. from IIT Madras, and I have spent over four years
+    understanding images and developing learning models for defect detection, registration, and segmentation. Working
+    with these models made me curious about why they work and how to make them better, and today my interests lie in
+    explaining, reasoning about, and accelerating foundation AI models. I have been living in Tokyo since January 2026,
+    looking for research engineer opportunities in computer vision and foundation models, soaking in the new culture,
+    and learning Japanese. I am hoping to pass JLPT N2 by summer 2027. If you are interested in my work, I would love to
+    chat. Reach me at [tanvi98.k@gmail.com](mailto:tanvi98.k@gmail.com) or on
+    [LinkedIn](https://www.linkedin.com/in/tanvi-kulkarni-809603184/).
 
   social_networks:
     - network: GitHub
@@ -49,8 +58,6 @@ cv:
         end_date: Feb 2022
         highlights:
           - Developed an ML model for **segmentation quality control** in collaboration with Eindhoven Medical Robotics, Netherlands. Achieved 97% classification accuracy and was successfully integrated into surgical planning software.
-          - "**3D surface imaging using structured light:** Point cloud reconstruction using a structured light source and a monocular camera. Explored learning and non-learning methods to obtain point clouds from depth maps."
-          - "**Accelerated MRI with untrained neural networks:** Explored untrained neural networks to generate high-quality MRI scans from low-resolution (compressed sensing) acquisitions. Improved average PSNR from 20 dB to 34 dB using a ConvDecoder architecture."
 
     Education:
       - institution: Indian Institute of Technology Madras
@@ -62,7 +69,7 @@ cv:
         highlights:
           - Majored in computer vision and deep learning for biomedical image analysis.
           - Thesis proposed a novel, general-purpose similarity metric for deformable medical image registration, published in the proceedings of **MIDL 2024** in Paris.
-          - Elected Girls' Hostel Sports Secretary. Won a bronze medal at the national-level Inter-IIT Sports Meet as a member of the badminton team.
+          - Elected Girls' Hostel Sports Secretary.
 
       - institution: PES University
         location: Bangalore, India
@@ -70,8 +77,30 @@ cv:
         studyType: Bachelor of Technology
         start_date: 2016
         end_date: 2020
-        highlights:
-          - Won multiple state- and national-level tournaments as a member of the university badminton team.
+
+    Awards and Recognition:
+      - bullet: Honored with multiple **Impact Awards** at GE Aerospace for excellence in teamwork, leadership, and project delivery.
+      - bullet: Won a **bronze medal** at the national-level Inter-IIT Sports Meet as a member of the badminton team.
+      - bullet: Won multiple state- and national-level tournaments as a member of the PES University badminton team.
+      - bullet: "Achieved top ranks in competitive exams: **99.69 percentile** in the state-level Karnataka CET (Common Entrance Test), ranking 561 out of 180,000 students, and **98.62 percentile** in the national-level GATE (Graduate Aptitude Test in Engineering), ranking 1,156 out of about 80,000 students."
+
+    # Keep in step with _bibliography/papers.bib, which feeds the publications page.
+    Publications:
+      - title: Registration Quality Evaluation Metric with Self-Supervised Siamese Networks
+        url: https://proceedings.mlr.press/v250/kulkarni24b.html
+        publisher: Medical Imaging with Deep Learning (MIDL), pp. 822–840
+        releaseDate: 2024
+        summary: "**Tanvi Kulkarni**, Sriprabha Ramanarayanan, Keerthi Ram, Mohanasankar Sivaprakasam"
+      - title: Learning to atlas register for rapid segmentation of brain structures in fetal MRI
+        url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12464/124643V/Learning-to-atlas-register-for-rapid-segmentation-of-brain-structures/10.1117/12.2653953.short
+        publisher: "Medical Imaging 2023: Image Processing, SPIE, vol. 12464, pp. 904–910"
+        releaseDate: 2023
+        summary: "**Tanvi Kulkarni**, KH Aqil, Jaikishan Jayakumar, Keerthi Ram, Mohanasankar Sivaprakasam"
+      - title: Confounding factors mitigation in brain age prediction using MRI with deformation fields
+        url: https://link.springer.com/chapter/10.1007/978-3-031-46005-0_6
+        publisher: International Workshop on PRedictive Intelligence In MEdicine, Springer, pp. 58–69
+        releaseDate: 2023
+        summary: "KH Aqil, **Tanvi Kulkarni**, Jaikishan Jayakumar, Keerthi Ram, Mohanasankar Sivaprakasam"
 
     Skills:
       - name: AI / ML
@@ -85,18 +114,14 @@ cv:
       - name: AI coding assistants
         keywords: [GitHub Copilot, Claude Code, Codex]
 
-    Community:
-      - bullet: Organized a 25-member U.S. engine facility visit and spearheaded team engagement activities and off-sites.
-      - bullet: Honored with multiple **Impact Awards** at GE Aerospace for excellence in teamwork, leadership, and project delivery.
-
     Languages:
       - name: English
         summary: Fluent
-      - name: Hindi
-        summary: Fluent
       - name: Japanese
         summary: Conversational (JLPT N3)
+      - name: Indian Languages
+        summary: Fluent in Marathi, Hindi and Kannada
 
-    Interests:
-      - name: Outside work
-        keywords: [Badminton, Reading, Swimming]
+    Selected Projects:
+      - bullet: "**[3D surface imaging using structured light](/projects/structured_light/)** (course project, IIT Madras): Point cloud reconstruction using a structured light source and a monocular camera. Explored learning and non-learning methods to obtain point clouds from depth maps."
+      - bullet: "**Accelerated MRI with untrained neural networks** (course project, IIT Madras): Explored untrained neural networks to generate high-quality MRI scans from low-resolution (compressed sensing) acquisitions. Improved average PSNR from 20 dB to 34 dB using a ConvDecoder architecture."

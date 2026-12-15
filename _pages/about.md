@@ -25,11 +25,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, welcome to my website. My name is Tanvi Kulkarni. I help computers to look and learn. 
-I completed an MS by research from the Indian Institute of Technology, Madras. My thesis studied deep learning-based image registration for fast segmentation in human brain scans.
-My research interests are in explaining segmentation models and faster edge deployment. 
+Hi, welcome to my website. My name is Tanvi Kulkarni. I help computers to look and learn. During my Master's at the Indian Institute of Technology, Madras, I developed a deep learning-based image registration metric for segmentation in human brain scans. I am curious about why AI models work and how to make them better, and my research interests lie in explaining segmentation models and faster edge deployment.
 
-When I am not researching, I like to read, write, paint, hike and cook.
+I have been living in Tokyo since January 2026 and am looking for AI research/engineer roles. If you are interested in my work, please reach out to me at [tanvi98.k@gmail.com](mailto:tanvi98.k@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/tanvi-kulkarni-809603184/).
+
+When I am not working, I like to read, write, paint, hike, cook and spend time with the family.
 
 <script>
   /* The mail icon opens the visitor's email app. Many people have none set up, so also copy and show the address. */
