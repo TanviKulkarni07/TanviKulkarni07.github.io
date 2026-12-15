@@ -16,27 +16,41 @@ cv:
 
   sections:
     Experience:
-      - company: GE Aerospace
-        position: Computer Vision Engineer
-        location: Bangalore, India
-        start_date: 2023
-        end_date: 2026
-        summary: Researched, developed, and evaluated proofs of concept for three main projects. Collaborated with chief engineers, gathered customer requirements, and maintained GitHub codebases.
+      - position: Freelance
+        start_date: Jan 2026
+        end_date: Present
         highlights:
-          - "**Defect prediction in metal 3D printing:** An in-process defect prediction system using physics-based machine learning. Achieved a 95% F1 score on limited training data using SVM and Random Forest models."
-          - "**X-ray inspection assistance model:** Developed an end-to-end defect detection pipeline using YOLO, DeepLab, and a physics-based X-ray simulator for synthetic data generation. Achieved automated defect detection in metal joints with a 90% true-positive rate and 0% false-positive rate, significantly boosting customer productivity."
+          - Integrated SAM2 with an Intel RealSense D435 camera for **real-time video tracking using TensorRT**.
+          - Built an **LLM-RAG pipeline** for generating responses from clinical medical reports.
+
+      - company: GE Aerospace
+        position: Research Engineer
+        location: Bangalore, India
+        start_date: Jun 2023
+        end_date: Jan 2026
+        summary: Researched, developed, and evaluated proof-of-concept defect detection algorithms for industrial inspection of jet engine parts.
+        highlights:
+          - "**Crack prediction in metal 3D printing:** Designed ML models with physics-based inputs like thermal and mechanical stresses. Achieved a 95% F1 score on a held-out set of about 20 parts."
+          - "**X-ray inspection assistance model:** Developed a YOLO + DeepLab model to detect metal joints and segment void defects. Achieved a 90% true-positive rate and 0% false-positive rate on a held-out set of 50 parts."
           - "**Depth estimation from monocular videos:** Independently researched monocular depth estimation and implemented a suitable state-of-the-art method on internal video data, providing a technology landscape for future borescope inspection solutions."
 
       - company: Sudha Gopalkrishnan Brain Centre, IIT Madras
         position: Research Associate
         location: Chennai, India
-        start_date: 2020
-        end_date: 2023
+        start_date: Feb 2022
+        end_date: Jun 2023
         highlights:
-          - Developed a data preprocessing pipeline for **3D volume reconstruction** of human fetal brains from 2D cellular images (terabyte-sized dataset).
-          - Developed an ML-based quality control method without ground truth in collaboration with Eindhoven Medical Robotics, Netherlands. Achieved **97% classification accuracy**, and the method was successfully integrated into surgical planning software.
-          - "**3D surface imaging using structured light** (key course project): Point cloud reconstruction using a structured light source and a monocular camera. Explored learning and non-learning methods to obtain point clouds from depth maps."
-          - "**Accelerated MRI with untrained neural networks** (key course project): Explored untrained neural networks to generate high-quality MRI scans from low-resolution (compressed sensing) counterparts, increasing average PSNR from 20 dB to 34 dB using a ConvDecoder architecture."
+          - Developed a data preprocessing pipeline for **3D volume reconstruction** of human fetal brains from 2D histology images (terabyte-sized dataset).
+
+      - company: Healthcare Technology Innovation Center, IIT Madras
+        position: Research Associate
+        location: Chennai, India
+        start_date: Jul 2021
+        end_date: Feb 2022
+        highlights:
+          - Developed an ML model for **segmentation quality control** in collaboration with Eindhoven Medical Robotics, Netherlands. Achieved 97% classification accuracy and was successfully integrated into surgical planning software.
+          - "**3D surface imaging using structured light:** Point cloud reconstruction using a structured light source and a monocular camera. Explored learning and non-learning methods to obtain point clouds from depth maps."
+          - "**Accelerated MRI with untrained neural networks:** Explored untrained neural networks to generate high-quality MRI scans from low-resolution (compressed sensing) acquisitions. Improved average PSNR from 20 dB to 34 dB using a ConvDecoder architecture."
 
     Education:
       - institution: Indian Institute of Technology Madras
@@ -58,10 +72,6 @@ cv:
         end_date: 2020
         highlights:
           - Won multiple state- and national-level tournaments as a member of the university badminton team.
-
-    Freelance:
-      - bullet: Integrated SAM2 with an Intel RealSense D435 camera for **real-time video tracking using TensorRT**.
-      - bullet: Built an **LLM-RAG pipeline** for generating responses from clinical medical reports.
 
     Skills:
       - name: AI / ML
