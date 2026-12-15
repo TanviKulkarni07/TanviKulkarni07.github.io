@@ -55,8 +55,8 @@ We also ran the network on our own Blender scene. Getting usable results took wo
 </div>
 <div class="caption">The network's result on our own scene.</div>
 
-## My contribution
+## Things I learnt
 
-- Computed the depth map from the multi-pattern images.
-- Explored 3D reconstruction with block matching, and stereo rectification for our own camera and projector setup.
-- Built the input dataset from our Blender scene, and worked on training the network with a single pattern.
+- How to compute a depth map from multi-pattern images.
+- 3D reconstruction with block matching, and stereo rectification for a custom camera and projector setup.
+- Building an input dataset from a custom Blender scene, and training the network with a single random pattern.
