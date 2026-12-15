@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Computer Vision Engineer
+subtitle: CV & AI Research Engineer
 
 profile:
   align: right
@@ -30,4 +30,24 @@ I completed an MS by research from the Indian Institute of Technology, Madras. M
 My research interests are in explaining segmentation models and faster edge deployment. 
 
 When I am not researching, I like to read, write, paint, hike and cook.
-Contact me at [tanvi98.k@gmail.com](mailto:tanvi98.k@gmail.com).
+
+<script>
+  /* The mail icon opens the visitor's email app. Many people have none set up, so also copy and show the address. */
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest('.contact-icons a[href^="mailto:"]');
+    if (!link) return;
+    var address = link.getAttribute("href").replace("mailto:", "");
+    var note = document.querySelector(".contact-note");
+    if (!note) return;
+    note.setAttribute("role", "status");
+    note.textContent = address;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(address).then(
+        function () {
+          note.textContent = "Email address copied: " + address;
+        },
+        function () {}
+      );
+    }
+  });
+</script>

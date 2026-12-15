@@ -9,6 +9,26 @@ horizontal: false
 ---
 
 <!-- pages/projects.md -->
+<style>
+  /* Same-height thumbnails, and the GitHub icon pinned to the bottom of every card */
+  .projects .card-img-top {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  .projects .card {
+    display: flex;
+    flex-direction: column;
+  }
+  .projects .card-body {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+  }
+  .projects .card-body > .row {
+    margin: auto 0 0 !important;
+  }
+</style>
+
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->

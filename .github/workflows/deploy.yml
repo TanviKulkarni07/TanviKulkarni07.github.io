@@ -55,6 +55,8 @@ on:
       - "!docs/FAQ.md"
       - "!docs/INSTALL.md"
       - "!README.md"
+  schedule:
+    - cron: "17 21 * * *" # daily at 06:17 Tokyo time, to pick up new Substack articles
   workflow_dispatch:
 
 permissions:

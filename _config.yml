@@ -98,7 +98,7 @@ navbar_fixed: true
 footer_fixed: true
 search_enabled: true
 socials_in_search: true
-posts_in_search: false
+posts_in_search: true
 bib_search: true
 
 # Dimensions
@@ -172,7 +172,9 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources: []
+external_sources:
+  - name: Substack
+    rss_url: https://tanvi996461.substack.com/feed
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -288,6 +290,12 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # Substack articles: the blog page links to Substack, so these local pages only redirect there.
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: default
 
 sass:
   style: compressed
@@ -320,7 +328,7 @@ terser:
 
 jekyll-archives:
   posts:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+    enabled: [] # options: year, tags, categories. Off because the blog only lists Substack articles.
     permalinks:
       year: "/blog/:year/"
       tags: "/blog/:type/:name/"
