@@ -106,7 +106,6 @@ def main():
     page = (
         f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{inline(cv["name"])} - CV</title><style>{CSS}</style></head><body>'
         f'<h1>{inline(cv["name"])}</h1><p class="role">{inline(cv["label"])}</p><p class="contact">{contact}</p>'
-        f'<h2>Professional Summary</h2><p>{inline(cv["summary"])}</p>'
         + "".join(section(name, entries) for name, entries in cv["sections"].items())
         + "</body></html>"
     )
